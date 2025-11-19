@@ -1,16 +1,24 @@
-## Hi there 👋
+# Portafolio Personal | Iván Oliva
 
-<!--
-**ivan-0liva/ivan-0liva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Este portafolio reúne mis proyectos, prácticas y actividades relacionadas con mi carrera. Aquí mostraré mi progreso técnico y mi desarrollo como futuro ingeniero en sistemas.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Contenido del Portafolio
+- Prácticas de redes (topologías, direccionamiento, routers, switches)  
+- Configuraciones y análisis de ciberseguridad  
+- Actividades de hardware y arquitectura de computadoras  
+- Programas básicos en C y Python  
+- Documentación y proyectos escolares importantes  
+
+---
+
+## 🎯 Objetivo del Portafolio
+Crear una base sólida de conocimientos y proyectos que demuestren mis habilidades en áreas técnicas clave como:
+- Hardware  
+- Redes  
+- Seguridad informática  
+
+---
+
+⭐ *Este portafolio se actualizará conforme avance en mis estudios y proyectos.*
